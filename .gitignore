@@ -1,0 +1,43 @@
+# ===== Lean / Lake 构建产物：绝不入库 =====
+.lake/
+build/
+*.olean
+*.ilean
+*.trace
+*.c
+
+# ===== 证明体与提交产物：未核验证明不进本仓 =====
+lean/
+*.lean
+*.proof
+*.kproof
+KProof*
+
+# ===== 研究台运行时状态 / 租约记录（含私有信息）=====
+.goldbach/
+.goldbach*
+goldbach-state.json
+*-assignment.json
+*-receipt.json
+
+# ===== 凭据与私钥 =====
+.env
+.env.*
+!.env.example
+.secrets/
+.ssh/
+id_rsa
+id_ed25519
+github_*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ===== 系统与编辑器 =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
